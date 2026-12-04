@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-03T09:33:47.259413+00:00",
+    "fetched_at": "2026-12-04T07:01:03.514849+00:00",
     "tenant_id": "78ca8843-c58b-4aca-824a-9d987a027867"
   },
   "windows": [],
@@ -11,8 +11,24 @@
   "enrollment": [],
   "configuration": [],
   "compliance": [],
-  "allApps": [],
-  "winApps": [],
+  "allApps": [
+    {
+      "name": "Notepad++ 8.9.5",
+      "platform": "Windows",
+      "type": "win32LobApp",
+      "state": "Published",
+      "ver": "2026-12-03"
+    }
+  ],
+  "winApps": [
+    {
+      "name": "Notepad++ 8.9.5",
+      "platform": "Windows",
+      "type": "win32LobApp",
+      "state": "Published",
+      "ver": "2026-12-03"
+    }
+  ],
   "iosApps": [],
   "androidApps": [],
   "bitlocker": [
