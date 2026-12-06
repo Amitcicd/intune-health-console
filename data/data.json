@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-05T18:31:25.438761+00:00",
+    "fetched_at": "2026-12-06T01:19:30.628398+00:00",
     "tenant_id": "78ca8843-c58b-4aca-824a-9d987a027867"
   },
   "windows": [],
@@ -34,22 +34,6 @@
   "bitlocker": [
     {
       "device": "dff49ffe-7e6a...",
-      "drive": "Data drive",
-      "method": "XTS-AES 256",
-      "state": "Fully Encrypted",
-      "key": "Escrowed to AAD",
-      "tpm": "Yes"
-    },
-    {
-      "device": "18eaf118-bdcc...",
-      "drive": "Data drive",
-      "method": "XTS-AES 256",
-      "state": "Fully Encrypted",
-      "key": "Escrowed to AAD",
-      "tpm": "Yes"
-    },
-    {
-      "device": "18eaf118-bdcc...",
       "drive": "Data drive",
       "method": "XTS-AES 256",
       "state": "Fully Encrypted",
