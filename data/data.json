@@ -1,9 +1,18 @@
 {
   "meta": {
-    "fetched_at": "2026-12-06T09:37:23.183400+00:00",
+    "fetched_at": "2026-12-06T18:21:45.031050+00:00",
     "tenant_id": "78ca8843-c58b-4aca-824a-9d987a027867"
   },
-  "windows": [],
+  "windows": [
+    {
+      "name": "LTAZUREAU001",
+      "user": "Amit@corpautomation.in",
+      "os": "10.0.26200.8037",
+      "compliance": "Compliant",
+      "lastSync": "1 hr ago",
+      "enrolled": "2026-12-06"
+    }
+  ],
   "apple": [],
   "macos": [],
   "android": [],
@@ -13,7 +22,35 @@
   "compliance": [],
   "allApps": [
     {
+      "name": "7-Zip",
+      "platform": "Windows",
+      "type": "win32LobApp",
+      "state": "Published",
+      "ver": "2026-12-06"
+    },
+    {
+      "name": "Company Portal",
+      "platform": "Windows",
+      "type": "winGetApp",
+      "state": "Published",
+      "ver": "2026-12-06"
+    },
+    {
+      "name": "Google Chrome",
+      "platform": "Windows",
+      "type": "win32LobApp",
+      "state": "Published",
+      "ver": "2026-12-06"
+    },
+    {
       "name": "Notepad++",
+      "platform": "Windows",
+      "type": "win32LobApp",
+      "state": "Published",
+      "ver": "2026-12-06"
+    },
+    {
+      "name": "Visual Studio Code (User)",
       "platform": "Windows",
       "type": "win32LobApp",
       "state": "Published",
@@ -22,7 +59,35 @@
   ],
   "winApps": [
     {
+      "name": "7-Zip",
+      "platform": "Windows",
+      "type": "win32LobApp",
+      "state": "Published",
+      "ver": "2026-12-06"
+    },
+    {
+      "name": "Company Portal",
+      "platform": "Windows",
+      "type": "winGetApp",
+      "state": "Published",
+      "ver": "2026-12-06"
+    },
+    {
+      "name": "Google Chrome",
+      "platform": "Windows",
+      "type": "win32LobApp",
+      "state": "Published",
+      "ver": "2026-12-06"
+    },
+    {
       "name": "Notepad++",
+      "platform": "Windows",
+      "type": "win32LobApp",
+      "state": "Published",
+      "ver": "2026-12-06"
+    },
+    {
+      "name": "Visual Studio Code (User)",
       "platform": "Windows",
       "type": "win32LobApp",
       "state": "Published",
@@ -42,6 +107,16 @@
     }
   ],
   "firewall": [],
-  "antivirus": [],
+  "antivirus": [
+    {
+      "device": "LTAZUREAU001",
+      "platform": "Windows",
+      "engine": "Defender",
+      "status": "Disabled",
+      "sigDate": "",
+      "lastScan": "Never",
+      "threats": "0"
+    }
+  ],
   "autopatch": []
 }
