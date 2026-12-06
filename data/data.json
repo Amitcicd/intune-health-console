@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-06T01:19:30.628398+00:00",
+    "fetched_at": "2026-12-06T09:37:23.183400+00:00",
     "tenant_id": "78ca8843-c58b-4aca-824a-9d987a027867"
   },
   "windows": [],
@@ -13,20 +13,20 @@
   "compliance": [],
   "allApps": [
     {
-      "name": "Notepad++ 8.9.5",
+      "name": "Notepad++",
       "platform": "Windows",
       "type": "win32LobApp",
       "state": "Published",
-      "ver": "2026-12-03"
+      "ver": "2026-12-06"
     }
   ],
   "winApps": [
     {
-      "name": "Notepad++ 8.9.5",
+      "name": "Notepad++",
       "platform": "Windows",
       "type": "win32LobApp",
       "state": "Published",
-      "ver": "2026-12-03"
+      "ver": "2026-12-06"
     }
   ],
   "iosApps": [],
