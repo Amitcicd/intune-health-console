@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-06T18:21:45.031050+00:00",
+    "fetched_at": "2026-12-07T01:33:44.849329+00:00",
     "tenant_id": "78ca8843-c58b-4aca-824a-9d987a027867"
   },
   "windows": [
@@ -9,7 +9,7 @@
       "user": "Amit@corpautomation.in",
       "os": "10.0.26200.8037",
       "compliance": "Compliant",
-      "lastSync": "1 hr ago",
+      "lastSync": "8 hr ago",
       "enrolled": "2026-12-06"
     }
   ],
