@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-08T12:32:44.355692+00:00",
+    "fetched_at": "2026-12-09T00:24:44.643132+00:00",
     "tenant_id": "78ca8843-c58b-4aca-824a-9d987a027867"
   },
   "windows": [
@@ -9,7 +9,7 @@
       "user": "Amit@corpautomation.in",
       "os": "10.0.26200.8037",
       "compliance": "Compliant",
-      "lastSync": "1 day(s) ago",
+      "lastSync": "2 day(s) ago",
       "enrolled": "2026-12-06"
     }
   ],
@@ -22,11 +22,32 @@
   "compliance": [],
   "allApps": [
     {
+      "name": ".NET SDK 10 (LTS)",
+      "platform": "Windows",
+      "type": "win32LobApp",
+      "state": "Published",
+      "ver": "2026-12-08"
+    },
+    {
+      "name": "7-Zip",
+      "platform": "Windows",
+      "type": "win32LobApp",
+      "state": "Published",
+      "ver": "2026-12-08"
+    },
+    {
       "name": "Company Portal",
       "platform": "Windows",
       "type": "winGetApp",
       "state": "Published",
       "ver": "2026-12-06"
+    },
+    {
+      "name": "Node.js LTS",
+      "platform": "Windows",
+      "type": "win32LobApp",
+      "state": "Published",
+      "ver": "2026-12-08"
     },
     {
       "name": "Notepad++",
@@ -45,11 +66,32 @@
   ],
   "winApps": [
     {
+      "name": ".NET SDK 10 (LTS)",
+      "platform": "Windows",
+      "type": "win32LobApp",
+      "state": "Published",
+      "ver": "2026-12-08"
+    },
+    {
+      "name": "7-Zip",
+      "platform": "Windows",
+      "type": "win32LobApp",
+      "state": "Published",
+      "ver": "2026-12-08"
+    },
+    {
       "name": "Company Portal",
       "platform": "Windows",
       "type": "winGetApp",
       "state": "Published",
       "ver": "2026-12-06"
+    },
+    {
+      "name": "Node.js LTS",
+      "platform": "Windows",
+      "type": "win32LobApp",
+      "state": "Published",
+      "ver": "2026-12-08"
     },
     {
       "name": "Notepad++",
