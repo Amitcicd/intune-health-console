@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-21T11:19:51.937335+00:00",
+    "fetched_at": "2026-12-21T20:32:14.168153+00:00",
     "tenant_id": "78ca8843-c58b-4aca-824a-9d987a027867"
   },
   "windows": [
@@ -22,90 +22,90 @@
   "compliance": [],
   "allApps": [
     {
-      "name": ".NET SDK 10 (LTS)",
-      "platform": "Windows",
-      "type": "win32LobApp",
-      "state": "Published",
-      "ver": "2026-12-08"
-    },
-    {
       "name": "7-Zip",
       "platform": "Windows",
       "type": "win32LobApp",
       "state": "Published",
-      "ver": "2026-12-08"
+      "ver": "2026-12-21"
     },
     {
-      "name": "Company Portal",
+      "name": "Adobe Acrobat Reader (64-bit)",
       "platform": "Windows",
-      "type": "winGetApp",
+      "type": "win32LobApp",
       "state": "Published",
-      "ver": "2026-12-06"
+      "ver": "2026-12-21"
+    },
+    {
+      "name": "Google Chrome",
+      "platform": "Windows",
+      "type": "win32LobApp",
+      "state": "Published",
+      "ver": "2026-12-21"
     },
     {
       "name": "Node.js LTS",
       "platform": "Windows",
       "type": "win32LobApp",
       "state": "Published",
-      "ver": "2026-12-08"
+      "ver": "2026-12-21"
     },
     {
       "name": "Notepad++",
       "platform": "Windows",
       "type": "win32LobApp",
       "state": "Published",
-      "ver": "2026-12-07"
+      "ver": "2026-12-21"
     },
     {
       "name": "Visual Studio Code (User)",
       "platform": "Windows",
       "type": "win32LobApp",
       "state": "Published",
-      "ver": "2026-12-07"
+      "ver": "2026-12-21"
     }
   ],
   "winApps": [
     {
-      "name": ".NET SDK 10 (LTS)",
-      "platform": "Windows",
-      "type": "win32LobApp",
-      "state": "Published",
-      "ver": "2026-12-08"
-    },
-    {
       "name": "7-Zip",
       "platform": "Windows",
       "type": "win32LobApp",
       "state": "Published",
-      "ver": "2026-12-08"
+      "ver": "2026-12-21"
     },
     {
-      "name": "Company Portal",
+      "name": "Adobe Acrobat Reader (64-bit)",
       "platform": "Windows",
-      "type": "winGetApp",
+      "type": "win32LobApp",
       "state": "Published",
-      "ver": "2026-12-06"
+      "ver": "2026-12-21"
+    },
+    {
+      "name": "Google Chrome",
+      "platform": "Windows",
+      "type": "win32LobApp",
+      "state": "Published",
+      "ver": "2026-12-21"
     },
     {
       "name": "Node.js LTS",
       "platform": "Windows",
       "type": "win32LobApp",
       "state": "Published",
-      "ver": "2026-12-08"
+      "ver": "2026-12-21"
     },
     {
       "name": "Notepad++",
       "platform": "Windows",
       "type": "win32LobApp",
       "state": "Published",
-      "ver": "2026-12-07"
+      "ver": "2026-12-21"
     },
     {
       "name": "Visual Studio Code (User)",
       "platform": "Windows",
       "type": "win32LobApp",
       "state": "Published",
-      "ver": "2026-12-07"
+      "ver": "2026-12-21"
     }
   ],
   "iosApps": [],
