@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-25T03:46:02.444580+00:00",
+    "fetched_at": "2026-12-25T11:13:15.870886+00:00",
     "tenant_id": "78ca8843-c58b-4aca-824a-9d987a027867"
   },
   "windows": [
@@ -9,7 +9,7 @@
       "user": "Amit@corpautomation.in",
       "os": "10.0.26200.8037",
       "compliance": "Compliant",
-      "lastSync": "2 day(s) ago",
+      "lastSync": "3 day(s) ago",
       "enrolled": "2026-12-22"
     },
     {
@@ -17,7 +17,7 @@
       "user": "Amit@corpautomation.in",
       "os": "10.0.26200.8037",
       "compliance": "Compliant",
-      "lastSync": "15 day(s) ago",
+      "lastSync": "16 day(s) ago",
       "enrolled": "2026-12-06"
     }
   ],
@@ -145,7 +145,7 @@
   "firewall": [],
   "antivirus": [
     {
-      "device": "LTAZUREAU001",
+      "device": "DESKTOP-4E525VQ",
       "platform": "Windows",
       "engine": "Defender",
       "status": "Disabled",
@@ -154,7 +154,7 @@
       "threats": "0"
     },
     {
-      "device": "DESKTOP-4E525VQ",
+      "device": "LTAZUREAU001",
       "platform": "Windows",
       "engine": "Defender",
       "status": "Disabled",
