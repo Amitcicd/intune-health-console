@@ -1,24 +1,24 @@
 {
   "meta": {
-    "fetched_at": "2026-12-27T01:05:17.988904+00:00",
+    "fetched_at": "2026-12-27T07:56:30.929530+00:00",
     "tenant_id": "78ca8843-c58b-4aca-824a-9d987a027867"
   },
   "windows": [
-    {
-      "name": "DESKTOP-4E525VQ",
-      "user": "Amit@corpautomation.in",
-      "os": "10.0.26200.8037",
-      "compliance": "Compliant",
-      "lastSync": "4 day(s) ago",
-      "enrolled": "2026-12-22"
-    },
     {
       "name": "LTAZUREAU001",
       "user": "Amit@corpautomation.in",
       "os": "10.0.26200.8037",
       "compliance": "Compliant",
-      "lastSync": "17 day(s) ago",
+      "lastSync": "18 day(s) ago",
       "enrolled": "2026-12-06"
+    },
+    {
+      "name": "DESKTOP-4E525VQ",
+      "user": "Amit@corpautomation.in",
+      "os": "10.0.26200.8037",
+      "compliance": "Compliant",
+      "lastSync": "5 day(s) ago",
+      "enrolled": "2026-12-22"
     }
   ],
   "apple": [],
