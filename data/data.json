@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2027-01-01T21:52:37.737598+00:00",
+    "fetched_at": "2027-01-02T02:19:01.253468+00:00",
     "tenant_id": "78ca8843-c58b-4aca-824a-9d987a027867"
   },
   "windows": [
@@ -159,7 +159,7 @@
   "firewall": [],
   "antivirus": [
     {
-      "device": "DESKTOP-4E525VQ",
+      "device": "LTAZUREAU001",
       "platform": "Windows",
       "engine": "Defender",
       "status": "Disabled",
@@ -168,7 +168,7 @@
       "threats": "0"
     },
     {
-      "device": "LTAZUREAU001",
+      "device": "DESKTOP-4E525VQ",
       "platform": "Windows",
       "engine": "Defender",
       "status": "Disabled",
